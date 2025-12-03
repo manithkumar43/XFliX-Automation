@@ -10,7 +10,12 @@ public class App {
 
         TestCases tests = new TestCases(); // Initialize your test class
 
+
         tests.testCase01();
+        tests.testCase02();
+        tests.testCase03();
+        tests.testcase04();
+        tests.testcase05();
         // END Tests
 
         tests.endTest(); // End your test by clearing connections and closing browser
